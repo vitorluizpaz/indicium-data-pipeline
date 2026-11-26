@@ -123,3 +123,7 @@ This project uses several tools to orchestrate a data pipeline with Meltano and 
     docker cp postgres_target:/var/lib/postgresql/data/final_file.csv {ABSOLUTE_PATH}  
     ```  
       **The CSV file showing orders and their details is generated inside the final directory.**
+
+## License
+
+MIT — see [LICENSE](LICENSE).
